@@ -1,9 +1,5 @@
 BinaryAlert: Serverless, Real-Time & Retroactive Malware Detection
 ==================================================================
-.. image:: https://travis-ci.org/airbnb/binaryalert.svg?branch=master
-  :target: https://travis-ci.org/airbnb/binaryalert
-  :alt: Build Status
-
 .. image:: https://coveralls.io/repos/github/airbnb/binaryalert/badge.svg?branch=master
   :target: https://coveralls.io/github/airbnb/binaryalert?branch=master
   :alt: Coverage Status
